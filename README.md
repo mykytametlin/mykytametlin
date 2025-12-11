@@ -1,15 +1,15 @@
-# Hi, I'm Mykyta Metlin 👋
+# Hi, I'm Mykyta Metlin 
 
 **Junior Salesforce Developer** focused on building clean, testable, and maintainable solutions on the Salesforce platform.
 
-- 🔭 Currently working on: Apex triggers & classes, LWC components, and Salesforce automation use cases  
-- 🌱 Learning: advanced Apex patterns, integration basics (REST), and preparing for **Platform Developer I** certification 
-- 🌍 Open to opportunities across **Europe** (remote or onsite)  
-- 📫 Reach me at: mykytametlin@gmail.com  
+- Currently working on: Apex triggers & classes, LWC components, and Salesforce automation use cases  
+- Learning: advanced Apex patterns, integration basics (REST), and preparing for **Platform Developer I** certification 
+- Open to opportunities across **Europe** (remote or onsite)  
+- Reach me at: mykytametlin@gmail.com  
 
 ---
 
-## 🚀 Tech Stack
+## Tech Stack
 
 **Salesforce & Backend**
 - Apex (classes, triggers, test classes)
@@ -29,11 +29,10 @@
 
 ---
 
-## 🎯 Goals
+## Goals
 
 - Build a solid portfolio of real-world Salesforce scenarios (Apex + LWC)
 - Achieve **Platform Developer I** certification
 - Join a strong engineering team as a **Junior Salesforce Developer** in Europe
 
 Thanks for stopping by!
-
