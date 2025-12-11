@@ -2,8 +2,8 @@
 
 **Junior Salesforce Developer** focused on building clean, testable, and maintainable solutions on the Salesforce platform.
 
-- Currently working on: Apex triggers & classes, LWC components, and Salesforce automation use cases  
-- Learning: advanced Apex patterns, integration basics (REST), and preparing for **Platform Developer I** certification 
+- Currently working on Apex triggers, service-layer logic, LWC components, and practical Salesforce automation scenarios
+- Expanding knowledge in Apex design patterns, integration (REST), and preparing for the Platform Developer I certification
 - Open to opportunities across **Europe** (remote or onsite)  
 - Reach me at: mykytametlin@gmail.com  
 
@@ -26,6 +26,13 @@
 - Git / GitHub
 - Test-driven development mindset (Apex test classes, code coverage)
 - Basic REST API concepts
+
+---
+
+## Current Focus
+- Building my full-featured Salesforce projects: Expense Manager, LWC DataTable Project, Integration Project
+- Improving test coverage and code quality in Apex
+- Practicing LWC development patterns and component communication
 
 ---
 
