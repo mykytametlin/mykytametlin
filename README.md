@@ -5,7 +5,7 @@
 - Currently working on Apex triggers, service-layer logic, LWC components, and practical Salesforce automation scenarios
 - Expanding knowledge in Apex design patterns, integration (REST), and preparing for the Platform Developer I certification
 - Open to opportunities across **Europe** (remote or onsite)  
-- Reach me at: mykytametlin@gmail.com  
+- Reach me at: mykytametlin@gmail.com  and www.linkedin.com/in/mykyta-metlin-07867637b
 
 ---
 
